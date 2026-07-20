@@ -9,6 +9,15 @@ Full-stack expense tracker: MongoDB, Express, React (Vite), Node.js. JWT auth, c
 - Monthly totals: income, expense, balance
 - Per-user data isolation (protected API routes)
 
+## Screenshots
+> Add screenshot image files into a `screenshots/` folder in the repo and update the file names below if needed.
+
+![Login page](screenshots/login.png)
+
+![Dashboard](screenshots/dashboard.png)
+
+![Expense form](screenshots/expense-form.png)
+
 ## Folder structure
 ```
 expense-tracker-mern/
