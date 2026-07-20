@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply text-sand font-body antialiased;
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(142, 110, 253, 0.18), transparent 22%),
+    radial-gradient(circle at 88% 18%, rgba(240, 142, 85, 0.12), transparent 22%),
+    linear-gradient(180deg, rgba(11, 17, 32, 1) 0%, rgba(14, 19, 34, 1) 55%, rgba(8, 11, 20, 1) 100%);
+  background-color: #070b17;
+  background-attachment: fixed;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 25% 30%, rgba(255, 255, 255, 0.05), transparent 16%),
+    radial-gradient(circle at 80% 75%, rgba(240, 142, 85, 0.12), transparent 18%);
+  pointer-events: none;
+}
+
+.card {
+  @apply bg-[#141c34]/95 border border-[#2f3f68] rounded-[2rem] shadow-[0_35px_80px_rgba(0,0,0,0.32)];
+  backdrop-filter: blur(14px);
+}
+
+.stat-card {
+  @apply relative overflow-hidden;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4rem;
+  height: 0.35rem;
+  border-bottom-right-radius: 9999px;
+  background: linear-gradient(90deg, rgba(142, 110, 253, 0.95), rgba(240, 142, 85, 0.4));
+}
+
+.entry-card {
+  @apply bg-[#121b2c] rounded-[1.5rem] transition transform duration-200 ease-out hover:-translate-y-0.5 hover:shadow-[0_20px_45px_rgba(0,0,0,0.2)];
+}
+
+.section-title {
+  @apply inline-flex items-center gap-2 text-xl font-semibold text-paper;
+}
+
+.section-title::after {
+  content: '';
+  display: inline-block;
+  width: 3rem;
+  height: 2px;
+  margin-left: 0.75rem;
+  background: rgba(142, 110, 253, 0.35);
+}
+
+.pill {
+  @apply inline-flex items-center rounded-full bg-[#232f55] px-3 py-1 text-[11px] uppercase tracking-[0.25em] text-sand/70;
+}
+
+.input-field {
+  @apply w-full bg-[#121a2d]/95 border border-[#27354e] rounded-2xl px-4 py-3 text-sand placeholder:text-sand/40 focus:outline-none focus:ring-2 focus:ring-moss focus:border-moss transition duration-200 ease-out shadow-inner shadow-black/10;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-moss to-clay text-[#06101c] font-semibold rounded-full px-5 py-3 shadow-[0_18px_40px_rgba(224,142,85,0.22)] transition duration-200 ease-out hover:shadow-[0_24px_55px_rgba(224,142,85,0.35)] hover:-translate-y-0.5;
+}
+
+.btn-danger {
+  @apply text-clay hover:text-clay/80 transition-colors;
+}
+
+button, input, select {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+input:focus, select:focus {
+  transform: translateY(-1px);
+}
